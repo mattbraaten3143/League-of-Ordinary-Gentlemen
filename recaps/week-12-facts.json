@@ -1,0 +1,2856 @@
+{
+ "week": 12,
+ "season": "2026",
+ "playoffWeekStart": 15,
+ "windows": [
+  "Start",
+  "Thu–Sat",
+  "Sun early",
+  "Sun late",
+  "SNF",
+  "MNF"
+ ],
+ "nflGames": [
+  {
+   "away": "GB",
+   "home": "LA",
+   "day": "Wednesday",
+   "time": "20:00",
+   "location": "Home",
+   "score": "13-26",
+   "window": "MNF"
+  },
+  {
+   "away": "CHI",
+   "home": "DET",
+   "day": "Thursday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "39-35",
+   "window": "Thu–Sat"
+  },
+  {
+   "away": "PHI",
+   "home": "DAL",
+   "day": "Thursday",
+   "time": "16:30",
+   "location": "Home",
+   "score": "39-38",
+   "window": "Thu–Sat"
+  },
+  {
+   "away": "KC",
+   "home": "BUF",
+   "day": "Thursday",
+   "time": "20:20",
+   "location": "Home",
+   "score": "10-13",
+   "window": "Thu–Sat"
+  },
+  {
+   "away": "DEN",
+   "home": "PIT",
+   "day": "Friday",
+   "time": "15:00",
+   "location": "Home",
+   "score": "5-27",
+   "window": "Thu–Sat"
+  },
+  {
+   "away": "NO",
+   "home": "CIN",
+   "day": "Sunday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "9-19",
+   "window": "Sun early"
+  },
+  {
+   "away": "BAL",
+   "home": "HOU",
+   "day": "Sunday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "23-26",
+   "window": "Sun early"
+  },
+  {
+   "away": "NYG",
+   "home": "IND",
+   "day": "Sunday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "34-30",
+   "window": "Sun early"
+  },
+  {
+   "away": "TEN",
+   "home": "JAX",
+   "day": "Sunday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "20-37",
+   "window": "Sun early"
+  },
+  {
+   "away": "NYJ",
+   "home": "MIA",
+   "day": "Sunday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "23-12",
+   "window": "Sun early"
+  },
+  {
+   "away": "ATL",
+   "home": "MIN",
+   "day": "Sunday",
+   "time": "13:00",
+   "location": "Home",
+   "score": "14-28",
+   "window": "Sun early"
+  },
+  {
+   "away": "NE",
+   "home": "LAC",
+   "day": "Sunday",
+   "time": "16:05",
+   "location": "Home",
+   "score": "35-10",
+   "window": "Sun late"
+  },
+  {
+   "away": "WAS",
+   "home": "ARI",
+   "day": "Sunday",
+   "time": "16:25",
+   "location": "Home",
+   "score": "27-17",
+   "window": "Sun late"
+  },
+  {
+   "away": "SEA",
+   "home": "SF",
+   "day": "Sunday",
+   "time": "16:25",
+   "location": "Home",
+   "score": "17-20",
+   "window": "Sun late"
+  },
+  {
+   "away": "LV",
+   "home": "CLE",
+   "day": "Sunday",
+   "time": "20:20",
+   "location": "Home",
+   "score": "16-13",
+   "window": "SNF"
+  },
+  {
+   "away": "CAR",
+   "home": "TB",
+   "day": "Monday",
+   "time": "20:15",
+   "location": "Home",
+   "score": "38-20",
+   "window": "MNF"
+  }
+ ],
+ "teams": {
+  "1": {
+   "name": "Matty Ice",
+   "matchup": 6,
+   "points": 77.8,
+   "flow": [
+    0.0,
+    8.2,
+    33.1,
+    48.4,
+    64.1,
+    77.8
+   ],
+   "starters": [
+    {
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "nfl": "LV",
+     "window": "SNF",
+     "pts": 15.7,
+     "proj": 15.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Zonovan Knight",
+     "pos": "RB",
+     "nfl": "ARI",
+     "window": "Sun late",
+     "pts": 5.4,
+     "proj": null,
+     "injuryNow": "Out (Back)"
+    },
+    {
+     "name": "Samaje Perine",
+     "pos": "RB",
+     "nfl": "CIN",
+     "window": "Sun early",
+     "pts": 6.4,
+     "proj": 9.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "window": "Sun early",
+     "pts": 11.7,
+     "proj": 16.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "window": "MNF",
+     "pts": 13.7,
+     "proj": 14.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "nfl": "NO",
+     "window": "Sun early",
+     "pts": 6.8,
+     "proj": 11.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "nfl": "NE",
+     "window": "Sun late",
+     "pts": 9.9,
+     "proj": 5.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "nfl": "DEN",
+     "window": "Thu–Sat",
+     "pts": 8.2,
+     "proj": 7.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Zavion Thomas",
+     "pos": "WR",
+     "nfl": "CHI",
+     "window": "Thu–Sat",
+     "pts": 0.0,
+     "proj": 3.4,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "nfl": "ARI",
+     "pts": 5.9,
+     "proj": 2.0,
+     "injuryNow": "Questionable (Quadriceps)"
+    },
+    {
+     "name": "Jack Bech",
+     "pos": "WR",
+     "nfl": "LV",
+     "pts": 1.3,
+     "proj": 6.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Raheim Sanders",
+     "pos": "RB",
+     "nfl": "CLE",
+     "pts": 0.0,
+     "proj": 1.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Efton Chism III",
+     "pos": "WR",
+     "nfl": "NE",
+     "pts": 0.0,
+     "proj": 6.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Bryce Lance",
+     "pos": "WR",
+     "nfl": "NO",
+     "pts": 0.0,
+     "proj": 0.9,
+     "injuryNow": null
+    },
+    {
+     "name": "David Njoku",
+     "pos": "TE",
+     "nfl": "LAC",
+     "pts": 0.0,
+     "proj": 4.1,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [
+    "Zavion Thomas"
+   ],
+   "bestLineup": 83.7,
+   "leftOnBench": 5.9,
+   "bestLineupPlayers": [
+    "Fernando Mendoza",
+    "Samaje Perine",
+    "Zonovan Knight",
+    "Tetairoa McMillan",
+    "Malik Nabers",
+    "Pat Bryant",
+    "Eli Raridon",
+    "Jordyn Tyson",
+    "Harrison Wallace III"
+   ]
+  },
+  "2": {
+   "name": "Murrdawgs Massage Parlor",
+   "matchup": 4,
+   "points": 143.05,
+   "flow": [
+    0.0,
+    0.0,
+    77.85,
+    112.55,
+    112.55,
+    143.05
+   ],
+   "starters": [
+    {
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "window": "Sun early",
+     "pts": 22.55,
+     "proj": 29.5,
+     "injuryNow": "Questionable (Ankle)"
+    },
+    {
+     "name": "Blake Corum",
+     "pos": "RB",
+     "nfl": "LAR",
+     "window": "MNF",
+     "pts": 30.5,
+     "proj": 11.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "nfl": "JAX",
+     "window": "Sun early",
+     "pts": 21.8,
+     "proj": 16.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Mike Evans",
+     "pos": "WR",
+     "nfl": "SF",
+     "window": "Sun late",
+     "pts": 5.9,
+     "proj": 13.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "window": "Sun late",
+     "pts": 28.8,
+     "proj": 24.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "window": "Sun early",
+     "pts": 11.4,
+     "proj": 15.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "window": "Sun early",
+     "pts": 4.0,
+     "proj": 14.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Josh Cameron",
+     "pos": "WR",
+     "nfl": "JAX",
+     "window": "Sun early",
+     "pts": 10.8,
+     "proj": 9.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "window": "Sun early",
+     "pts": 7.3,
+     "proj": 16.0,
+     "injuryNow": "Questionable (Calf)"
+    }
+   ],
+   "bench": [
+    {
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "nfl": "NO",
+     "pts": 17.6,
+     "proj": 20.4,
+     "injuryNow": "Questionable (Shoulder)"
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "nfl": "ARI",
+     "pts": 16.6,
+     "proj": 10.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "nfl": "TEN",
+     "pts": 14.2,
+     "proj": 13.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "nfl": "WAS",
+     "pts": 13.6,
+     "proj": 12.9,
+     "injuryNow": null
+    },
+    {
+     "name": "George Kittle",
+     "pos": "TE",
+     "nfl": "SF",
+     "pts": 13.5,
+     "proj": 12.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "nfl": "PIT",
+     "pts": 6.4,
+     "proj": 7.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "nfl": "CLE",
+     "pts": 6.1,
+     "proj": 9.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Jadarian Price",
+     "pos": "RB",
+     "nfl": "SEA",
+     "pts": 4.4,
+     "proj": 6.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Tez Johnson",
+     "pos": "WR",
+     "nfl": "TB",
+     "pts": 3.3,
+     "proj": 2.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Deion Burks",
+     "pos": "WR",
+     "nfl": "IND",
+     "pts": 2.7,
+     "proj": 4.1,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 172.95,
+   "leftOnBench": 29.9,
+   "bestLineupPlayers": [
+    "Joe Burrow",
+    "Blake Corum",
+    "Chris Rodriguez Jr.",
+    "Jaxon Smith-Njigba",
+    "Stefon Diggs",
+    "Garrett Wilson",
+    "George Kittle",
+    "Tyler Allgeier",
+    "Tony Pollard"
+   ]
+  },
+  "3": {
+   "name": "Cheesehead10",
+   "matchup": 1,
+   "points": 48.9,
+   "flow": [
+    0.0,
+    13.5,
+    13.7,
+    30.8,
+    30.8,
+    48.9
+   ],
+   "starters": [
+    {
+     "name": "Tom Brady",
+     "pos": "QB",
+     "nfl": "",
+     "window": "Sun early",
+     "pts": 0.0,
+     "proj": null,
+     "injuryNow": null
+    },
+    {
+     "name": "Rachaad White",
+     "pos": "RB",
+     "nfl": "WAS",
+     "window": "Sun late",
+     "pts": 2.6,
+     "proj": 5.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Corey Kiner",
+     "pos": "RB",
+     "nfl": "NE",
+     "window": "Sun late",
+     "pts": 2.8,
+     "proj": 7.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Tre' Harris",
+     "pos": "WR",
+     "nfl": "LAC",
+     "window": "Sun late",
+     "pts": 11.7,
+     "proj": 6.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "window": "Thu–Sat",
+     "pts": 14.0,
+     "proj": 13.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "nfl": "TB",
+     "window": "MNF",
+     "pts": 20.4,
+     "proj": 9.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "window": "Thu–Sat",
+     "pts": -0.5,
+     "proj": 12.4,
+     "injuryNow": "Out (Knee)"
+    },
+    {
+     "name": "DJ Giddens",
+     "pos": "RB",
+     "nfl": "IND",
+     "window": "Sun early",
+     "pts": 0.2,
+     "proj": 4.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Trevor Etienne",
+     "pos": "RB",
+     "nfl": "CAR",
+     "window": "MNF",
+     "pts": -2.3,
+     "proj": 2.8,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "nfl": "TEN",
+     "pts": 24.1,
+     "proj": 11.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "pts": 18.8,
+     "proj": 14.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "nfl": "LV",
+     "pts": 18.3,
+     "proj": 7.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "pts": 8.7,
+     "proj": 27.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Chig Okonkwo",
+     "pos": "TE",
+     "nfl": "WAS",
+     "pts": 6.8,
+     "proj": 10.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "nfl": "LAC",
+     "pts": 5.8,
+     "proj": 11.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Will Shipley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "pts": 4.6,
+     "proj": 5.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Savion Williams",
+     "pos": "WR",
+     "nfl": "GB",
+     "pts": 3.1,
+     "proj": 4.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Oscar Delp",
+     "pos": "TE",
+     "nfl": "NO",
+     "pts": 0.0,
+     "proj": 2.5,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [
+    "Tom Brady"
+   ],
+   "bestLineup": 123.4,
+   "leftOnBench": 74.5,
+   "bestLineupPlayers": [
+    "Jayden Daniels",
+    "Will Shipley",
+    "Corey Kiner",
+    "Carnell Tate",
+    "Emeka Egbuka",
+    "Drake London",
+    "Michael Mayer",
+    "Jameson Williams",
+    "Tre' Harris"
+   ]
+  },
+  "4": {
+   "name": "Bad Bunny's Bush",
+   "matchup": 6,
+   "points": 117.85,
+   "flow": [
+    0.0,
+    59.85,
+    103.65,
+    106.95,
+    106.95,
+    117.85
+   ],
+   "starters": [
+    {
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "window": "Thu–Sat",
+     "pts": 4.35,
+     "proj": 23.2,
+     "injuryNow": null
+    },
+    {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "window": "Thu–Sat",
+     "pts": 29.2,
+     "proj": 14.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "window": "Sun early",
+     "pts": 34.9,
+     "proj": 15.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "nfl": "SF",
+     "window": "Sun late",
+     "pts": 3.3,
+     "proj": 6.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "nfl": "BUF",
+     "window": "Thu–Sat",
+     "pts": 6.3,
+     "proj": 7.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Chimere Dike",
+     "pos": "WR",
+     "nfl": "TEN",
+     "window": "Sun early",
+     "pts": 8.9,
+     "proj": 8.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "nfl": "DET",
+     "window": "Thu–Sat",
+     "pts": 14.4,
+     "proj": 12.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "window": "Thu–Sat",
+     "pts": 5.6,
+     "proj": 13.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "nfl": "LAR",
+     "window": "MNF",
+     "pts": 10.9,
+     "proj": 8.4,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Woody Marks",
+     "pos": "RB",
+     "nfl": "HOU",
+     "pts": 8.8,
+     "proj": 8.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Braelon Allen",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "pts": 8.4,
+     "proj": 9.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "pts": 5.0,
+     "proj": 18.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Dohnte Meyers",
+     "pos": "WR",
+     "nfl": "CIN",
+     "pts": 2.3,
+     "proj": 5.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "nfl": "TB",
+     "pts": 1.9,
+     "proj": 1.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Jalen Royals",
+     "pos": "WR",
+     "nfl": "KC",
+     "pts": 1.5,
+     "proj": 0.1,
+     "injuryNow": "Out (Ankle)"
+    },
+    {
+     "name": "Isaac TeSlaa",
+     "pos": "WR",
+     "nfl": "DET",
+     "pts": 0.0,
+     "proj": 4.3,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 126.8,
+   "leftOnBench": 8.95,
+   "bestLineupPlayers": [
+    "Matthew Stafford",
+    "Jonathan Taylor",
+    "D'Andre Swift",
+    "Konata Mumpfield",
+    "Chimere Dike",
+    "Khalil Shakir",
+    "Sam LaPorta",
+    "Woody Marks",
+    "Braelon Allen"
+   ]
+  },
+  "5": {
+   "name": "CeeDeez Nutz",
+   "matchup": 2,
+   "points": 157.4,
+   "flow": [
+    0.0,
+    65.4,
+    67.7,
+    74.9,
+    105.6,
+    157.4
+   ],
+   "starters": [
+    {
+     "name": "Deshaun Watson",
+     "pos": "QB",
+     "nfl": "CLE",
+     "window": "SNF",
+     "pts": 22.1,
+     "proj": 19.4,
+     "injuryNow": "Out (Knee)"
+    },
+    {
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "window": "MNF",
+     "pts": 46.0,
+     "proj": 15.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Breece Hall",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "window": "Sun early",
+     "pts": 2.3,
+     "proj": 12.6,
+     "injuryNow": null
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "window": "Thu–Sat",
+     "pts": 22.4,
+     "proj": 20.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Antonio Williams",
+     "pos": "WR",
+     "nfl": "WAS",
+     "window": "Sun late",
+     "pts": 7.2,
+     "proj": 9.6,
+     "injuryNow": "Questionable (Knee)"
+    },
+    {
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "window": "Thu–Sat",
+     "pts": 43.0,
+     "proj": 14.1,
+     "injuryNow": "Questionable (Back)"
+    },
+    {
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "nfl": "GB",
+     "window": "MNF",
+     "pts": 3.4,
+     "proj": 10.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Tyler Higbee",
+     "pos": "TE",
+     "nfl": "LAR",
+     "window": "MNF",
+     "pts": 2.4,
+     "proj": null,
+     "injuryNow": "Out (Chest)"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "nfl": "CLE",
+     "window": "SNF",
+     "pts": 8.6,
+     "proj": 13.6,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Cam Ward",
+     "pos": "QB",
+     "nfl": "TEN",
+     "pts": 28.95,
+     "proj": 16.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Mark Andrews",
+     "pos": "TE",
+     "nfl": "BAL",
+     "pts": 4.0,
+     "proj": 8.0,
+     "injuryNow": null
+    },
+    {
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "nfl": "NE",
+     "pts": 4.0,
+     "proj": 7.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Ty Johnson",
+     "pos": "RB",
+     "nfl": "BUF",
+     "pts": 3.2,
+     "proj": 4.3,
+     "injuryNow": null
+    },
+    {
+     "name": "LeQuint Allen Jr.",
+     "pos": "RB",
+     "nfl": "JAX",
+     "pts": 3.1,
+     "proj": 5.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Devin Singletary",
+     "pos": "RB",
+     "nfl": "NYG",
+     "pts": 2.9,
+     "proj": 7.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Darren Waller",
+     "pos": "TE",
+     "nfl": "CAR",
+     "pts": 2.4,
+     "proj": 8.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Jordan James",
+     "pos": "RB",
+     "nfl": "SF",
+     "pts": 0.0,
+     "proj": 0.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Eli Stowers",
+     "pos": "TE",
+     "nfl": "PHI",
+     "pts": 0.0,
+     "proj": 2.8,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 167.55,
+   "leftOnBench": 10.15,
+   "bestLineupPlayers": [
+    "Cam Ward",
+    "Chuba Hubbard",
+    "Quinshon Judkins",
+    "DeVonta Smith",
+    "CeeDee Lamb",
+    "Antonio Williams",
+    "Mark Andrews",
+    "DeMario Douglas",
+    "Tucker Kraft"
+   ]
+  },
+  "6": {
+   "name": "PerryCock",
+   "matchup": 4,
+   "points": 108.95,
+   "flow": [
+    0.0,
+    38.05,
+    89.85,
+    108.95,
+    108.95,
+    108.95
+   ],
+   "starters": [
+    {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "nfl": "DEN",
+     "window": "Thu–Sat",
+     "pts": 3.15,
+     "proj": 17.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "window": "Sun late",
+     "pts": 19.1,
+     "proj": 17.7,
+     "injuryNow": null
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "window": "Thu–Sat",
+     "pts": 21.5,
+     "proj": 17.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "window": "Sun early",
+     "pts": 2.5,
+     "proj": 20.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "window": "Sun early",
+     "pts": 15.4,
+     "proj": 18.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "window": "Sun early",
+     "pts": 21.9,
+     "proj": 15.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "nfl": "KC",
+     "window": "Thu–Sat",
+     "pts": 11.1,
+     "proj": 9.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Josh Downs",
+     "pos": "WR",
+     "nfl": "KC",
+     "window": "Thu–Sat",
+     "pts": 2.3,
+     "proj": 6.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "nfl": "JAX",
+     "window": "Sun early",
+     "pts": 12.0,
+     "proj": 12.3,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "nfl": "NYG",
+     "pts": 26.0,
+     "proj": 7.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Justice Hill",
+     "pos": "RB",
+     "nfl": "BAL",
+     "pts": 14.5,
+     "proj": 7.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "nfl": "SEA",
+     "pts": 13.8,
+     "proj": 6.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "nfl": "ATL",
+     "pts": 4.9,
+     "proj": 8.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Xavier Hutchinson",
+     "pos": "WR",
+     "nfl": "HOU",
+     "pts": 2.1,
+     "proj": 8.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Michael Pittman Jr.",
+     "pos": "WR",
+     "nfl": "PIT",
+     "pts": 1.7,
+     "proj": 5.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Troy Franklin",
+     "pos": "WR",
+     "nfl": "DEN",
+     "pts": 1.1,
+     "proj": 2.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Ray Davis",
+     "pos": "RB",
+     "nfl": "BUF",
+     "pts": 0.6,
+     "proj": 1.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Nicholas Singleton",
+     "pos": "RB",
+     "nfl": "TEN",
+     "pts": 0.3,
+     "proj": 0.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Isaiah Davis",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "pts": 0.0,
+     "proj": 0.4,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 146.45,
+   "leftOnBench": 37.5,
+   "bestLineupPlayers": [
+    "Bo Nix",
+    "James Cook III",
+    "Christian McCaffrey",
+    "Malachi Fields",
+    "Chris Olave",
+    "Justin Jefferson",
+    "Travis Kelce",
+    "Justice Hill",
+    "Cooper Kupp"
+   ]
+  },
+  "7": {
+   "name": "Geno-Cide Smith",
+   "matchup": 3,
+   "points": 130.3,
+   "flow": [
+    0.0,
+    21.5,
+    111.6,
+    130.3,
+    130.3,
+    130.3
+   ],
+   "starters": [
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "window": "Thu–Sat",
+     "pts": 8.9,
+     "proj": 21.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "nfl": "NO",
+     "window": "Sun early",
+     "pts": 11.9,
+     "proj": 13.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Aaron Jones Sr.",
+     "pos": "RB",
+     "nfl": "MIN",
+     "window": "Sun early",
+     "pts": 14.0,
+     "proj": 11.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "window": "Sun early",
+     "pts": 18.2,
+     "proj": 17.5,
+     "injuryNow": null
+    },
+    {
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "nfl": "PIT",
+     "window": "Thu–Sat",
+     "pts": 12.6,
+     "proj": 6.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "window": "Sun early",
+     "pts": 24.0,
+     "proj": 16.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "window": "Sun late",
+     "pts": 18.7,
+     "proj": 15.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Dalton Schultz",
+     "pos": "TE",
+     "nfl": "HOU",
+     "window": "Sun early",
+     "pts": 11.6,
+     "proj": 8.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Tank Dell",
+     "pos": "WR",
+     "nfl": "HOU",
+     "window": "Sun early",
+     "pts": 10.4,
+     "proj": 6.8,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "pts": 32.45,
+     "proj": 27.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "pts": 16.5,
+     "proj": 14.7,
+     "injuryNow": "Questionable (Toe)"
+    },
+    {
+     "name": "Kimani Vidal",
+     "pos": "RB",
+     "nfl": "LAC",
+     "pts": 6.9,
+     "proj": 8.5,
+     "injuryNow": "Questionable (Knee)"
+    },
+    {
+     "name": "Roman Wilson",
+     "pos": "WR",
+     "nfl": "PIT",
+     "pts": 4.7,
+     "proj": 3.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Jauan Jennings",
+     "pos": "WR",
+     "nfl": "MIN",
+     "pts": 2.0,
+     "proj": null,
+     "injuryNow": null
+    },
+    {
+     "name": "Xavier Legette",
+     "pos": "WR",
+     "nfl": "CAR",
+     "pts": 0.0,
+     "proj": 0.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Kaytron Allen",
+     "pos": "RB",
+     "nfl": "MIA",
+     "pts": 0.0,
+     "proj": 2.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Marvin Mims Jr.",
+     "pos": "WR",
+     "nfl": "DEN",
+     "pts": -0.2,
+     "proj": 3.5,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 159.95,
+   "leftOnBench": 29.65,
+   "bestLineupPlayers": [
+    "Dak Prescott",
+    "Kyren Williams",
+    "Aaron Jones Sr.",
+    "Zay Flowers",
+    "Nico Collins",
+    "DK Metcalf",
+    "Trey McBride",
+    "Travis Etienne Jr.",
+    "Dalton Schultz"
+   ]
+  },
+  "8": {
+   "name": "PhilthyPhil",
+   "matchup": 5,
+   "points": 187.1,
+   "flow": [
+    0.0,
+    52.1,
+    112.3,
+    128.0,
+    138.9,
+    187.1
+   ],
+   "starters": [
+    {
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "nfl": "HOU",
+     "window": "Sun early",
+     "pts": 34.0,
+     "proj": 28.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "window": "Thu–Sat",
+     "pts": 48.2,
+     "proj": 26.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "window": "MNF",
+     "pts": 31.7,
+     "proj": 20.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "window": "MNF",
+     "pts": 16.5,
+     "proj": 16.2,
+     "injuryNow": "Out (Concussion)"
+    },
+    {
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "nfl": "KC",
+     "window": "Thu–Sat",
+     "pts": 3.9,
+     "proj": 11.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "nfl": "MIA",
+     "window": "Sun early",
+     "pts": 7.9,
+     "proj": 9.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "nfl": "CLE",
+     "window": "SNF",
+     "pts": 10.9,
+     "proj": 10.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "nfl": "MIA",
+     "window": "Sun early",
+     "pts": 18.3,
+     "proj": 12.8,
+     "injuryNow": "Questionable (Knee)"
+    },
+    {
+     "name": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "nfl": "WAS",
+     "window": "Sun late",
+     "pts": 15.7,
+     "proj": 8.9,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "pts": 34.75,
+     "proj": 26.9,
+     "injuryNow": "Questionable (Undisclosed)"
+    },
+    {
+     "name": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "nfl": "SF",
+     "pts": 16.9,
+     "proj": 8.2,
+     "injuryNow": "Questionable (Shoulder)"
+    },
+    {
+     "name": "Jordan Mason",
+     "pos": "RB",
+     "nfl": "MIN",
+     "pts": 13.5,
+     "proj": 10.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "nfl": "NE",
+     "pts": 12.2,
+     "proj": 8.6,
+     "injuryNow": "Questionable (Ankle)"
+    },
+    {
+     "name": "Brenton Strange",
+     "pos": "TE",
+     "nfl": "JAX",
+     "pts": 10.8,
+     "proj": null,
+     "injuryNow": "Out (Concussion)"
+    },
+    {
+     "name": "Dalton Kincaid",
+     "pos": "TE",
+     "nfl": "BUF",
+     "pts": 3.3,
+     "proj": 7.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Mike Washington Jr.",
+     "pos": "RB",
+     "nfl": "LV",
+     "pts": 1.9,
+     "proj": 5.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Barion Brown",
+     "pos": "WR",
+     "nfl": "NO",
+     "pts": 0.2,
+     "proj": 1.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "nfl": "DAL",
+     "pts": 0.0,
+     "proj": 8.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Tory Horton",
+     "pos": "WR",
+     "nfl": "SEA",
+     "pts": 0.0,
+     "proj": 2.5,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 205.15,
+   "leftOnBench": 18.05,
+   "bestLineupPlayers": [
+    "Caleb Williams",
+    "Jahmyr Gibbs",
+    "Bucky Irving",
+    "Deebo Samuel Sr.",
+    "Christian Watson",
+    "Mack Hollins",
+    "Harold Fannin Jr.",
+    "Ollie Gordon II",
+    "Jacory Croskey-Merritt"
+   ]
+  },
+  "9": {
+   "name": "Bijan al Gaib",
+   "matchup": 3,
+   "points": 145.1,
+   "flow": [
+    0.0,
+    75.5,
+    145.1,
+    145.1,
+    145.1,
+    145.1
+   ],
+   "starters": [
+    {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "window": "Sun early",
+     "pts": 19.0,
+     "proj": 26.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "window": "Thu–Sat",
+     "pts": 35.3,
+     "proj": 19.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "window": "Sun early",
+     "pts": 4.0,
+     "proj": 13.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "window": "Thu–Sat",
+     "pts": 23.6,
+     "proj": 21.1,
+     "injuryNow": null
+    },
+    {
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "window": "Thu–Sat",
+     "pts": 11.7,
+     "proj": 14.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Courtland Sutton",
+     "pos": "WR",
+     "nfl": "DEN",
+     "window": "Thu–Sat",
+     "pts": 1.4,
+     "proj": 6.9,
+     "injuryNow": null
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "nfl": "MIN",
+     "window": "Sun early",
+     "pts": 18.3,
+     "proj": 10.8,
+     "injuryNow": null
+    },
+    {
+     "name": "DJ Moore",
+     "pos": "WR",
+     "nfl": "BUF",
+     "window": "Thu–Sat",
+     "pts": 3.5,
+     "proj": 10.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "window": "Sun early",
+     "pts": 28.3,
+     "proj": 19.6,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Mason Taylor",
+     "pos": "TE",
+     "nfl": "NYJ",
+     "pts": 8.0,
+     "proj": 7.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "nfl": "DET",
+     "pts": 3.5,
+     "proj": 4.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Nate Boerkircher",
+     "pos": "TE",
+     "nfl": "JAX",
+     "pts": 1.3,
+     "proj": 2.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Kaelon Black",
+     "pos": "RB",
+     "nfl": "SF",
+     "pts": 0.6,
+     "proj": 4.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Isaiah Bond",
+     "pos": "WR",
+     "nfl": "CLE",
+     "pts": 0.0,
+     "proj": 3.2,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 151.7,
+   "leftOnBench": 6.6,
+   "bestLineupPlayers": [
+    "Trevor Lawrence",
+    "Javonte Williams",
+    "Bijan Robinson",
+    "Amon-Ra St. Brown",
+    "George Pickens",
+    "DJ Moore",
+    "T.J. Hockenson",
+    "Mason Taylor",
+    "Chase Brown"
+   ]
+  },
+  "10": {
+   "name": "Open for Business",
+   "matchup": 2,
+   "points": 48.7,
+   "flow": [
+    0.0,
+    48.7,
+    48.7,
+    48.7,
+    48.7,
+    48.7
+   ],
+   "starters": [
+    {
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "nfl": "DEN",
+     "window": "Thu–Sat",
+     "pts": 15.2,
+     "proj": 17.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "nfl": "CHI",
+     "window": "Thu–Sat",
+     "pts": 26.7,
+     "proj": 12.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "nfl": "BUF",
+     "window": "Thu–Sat",
+     "pts": 0.0,
+     "proj": 6.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "nfl": "PIT",
+     "window": "Thu–Sat",
+     "pts": 6.8,
+     "proj": 5.1,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "nfl": "LAC",
+     "pts": 21.9,
+     "proj": 12.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Anthony Richardson Sr.",
+     "pos": "QB",
+     "nfl": "IND",
+     "pts": 19.4,
+     "proj": 17.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Jerry Jeudy",
+     "pos": "WR",
+     "nfl": "CLE",
+     "pts": 18.0,
+     "proj": 6.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "nfl": "MIN",
+     "pts": 13.1,
+     "proj": 23.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "pts": 12.3,
+     "proj": 10.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "nfl": "TEN",
+     "pts": 10.8,
+     "proj": 6.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "nfl": "SEA",
+     "pts": 10.0,
+     "proj": 10.0,
+     "injuryNow": "Questionable (Shoulder)"
+    },
+    {
+     "name": "Ted Hurst III",
+     "pos": "WR",
+     "nfl": "TB",
+     "pts": 7.6,
+     "proj": 5.6,
+     "injuryNow": null
+    },
+    {
+     "name": "Chris Bell",
+     "pos": "WR",
+     "nfl": "MIA",
+     "pts": 5.4,
+     "proj": 4.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Kaleb Johnson",
+     "pos": "RB",
+     "nfl": "GB",
+     "pts": 4.2,
+     "proj": 6.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "nfl": "LAC",
+     "pts": 3.2,
+     "proj": 7.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Cyrus Allen",
+     "pos": "WR",
+     "nfl": "KC",
+     "pts": 2.9,
+     "proj": 2.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Treylon Burks",
+     "pos": "WR",
+     "nfl": "WAS",
+     "pts": 2.8,
+     "proj": 6.2,
+     "injuryNow": "Questionable (Hip)"
+    },
+    {
+     "name": "MarShawn Lloyd",
+     "pos": "RB",
+     "nfl": "GB",
+     "pts": 2.6,
+     "proj": 6.4,
+     "injuryNow": null
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "pos": "WR",
+     "nfl": "JAX",
+     "pts": 1.7,
+     "proj": 7.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Tai Felton",
+     "pos": "WR",
+     "nfl": "MIN",
+     "pts": 1.1,
+     "proj": 7.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Ja'Kobi Lane",
+     "pos": "WR",
+     "nfl": "BAL",
+     "pts": 0.0,
+     "proj": 6.5,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [
+    "Keon Coleman"
+   ],
+   "bestLineup": 141.9,
+   "leftOnBench": 93.2,
+   "bestLineupPlayers": [
+    "Anthony Richardson Sr.",
+    "Omarion Hampton",
+    "Jonah Coleman",
+    "Rome Odunze",
+    "Jerry Jeudy",
+    "Elic Ayomanor",
+    "Tyler Warren",
+    "Zach Charbonnet",
+    "Ted Hurst III"
+   ]
+  },
+  "11": {
+   "name": "ChrisUMD23",
+   "matchup": 5,
+   "points": 83.85,
+   "flow": [
+    0.0,
+    61.05,
+    80.45,
+    80.45,
+    83.85,
+    83.85
+   ],
+   "starters": [
+    {
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "window": "Thu–Sat",
+     "pts": 22.95,
+     "proj": 26.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "window": "Thu–Sat",
+     "pts": 0.7,
+     "proj": 15.6,
+     "injuryNow": "Questionable (Neck)"
+    },
+    {
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "window": "Sun early",
+     "pts": 9.6,
+     "proj": 13.9,
+     "injuryNow": null
+    },
+    {
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "nfl": "LV",
+     "window": "SNF",
+     "pts": 3.4,
+     "proj": 8.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "window": "Thu–Sat",
+     "pts": 7.5,
+     "proj": 16.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "nfl": "DEN",
+     "window": "Thu–Sat",
+     "pts": 10.3,
+     "proj": 10.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Kenyon Sadiq",
+     "pos": "TE",
+     "nfl": "NYJ",
+     "window": "Sun early",
+     "pts": 2.9,
+     "proj": 6.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Emmett Johnson",
+     "pos": "RB",
+     "nfl": "KC",
+     "window": "Thu–Sat",
+     "pts": 19.6,
+     "proj": 18.6,
+     "injuryNow": null
+    },
+    {
+     "name": "David Montgomery",
+     "pos": "RB",
+     "nfl": "HOU",
+     "window": "Sun early",
+     "pts": 6.9,
+     "proj": 10.9,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "pts": 15.5,
+     "proj": 9.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Chris Godwin Jr.",
+     "pos": "WR",
+     "nfl": "TB",
+     "pts": 8.9,
+     "proj": 8.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "nfl": "NE",
+     "pts": 8.8,
+     "proj": 10.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "nfl": "ATL",
+     "pts": 8.45,
+     "proj": 15.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Kenny Gainwell",
+     "pos": "RB",
+     "nfl": "TB",
+     "pts": 6.3,
+     "proj": 6.2,
+     "injuryNow": "Questionable (Shoulder)"
+    },
+    {
+     "name": "Brevyn Spann-Ford",
+     "pos": "TE",
+     "nfl": "DAL",
+     "pts": 2.5,
+     "proj": 5.7,
+     "injuryNow": null
+    },
+    {
+     "name": "Alvin Kamara",
+     "pos": "RB",
+     "nfl": "NO",
+     "pts": 2.3,
+     "proj": 8.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Xavier Worthy",
+     "pos": "WR",
+     "nfl": "KC",
+     "pts": 0.0,
+     "proj": 5.0,
+     "injuryNow": null
+    },
+    {
+     "name": "Rashod Bateman",
+     "pos": "WR",
+     "nfl": "BAL",
+     "pts": 0.0,
+     "proj": 5.9,
+     "injuryNow": "Questionable (Undisclosed)"
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 110.05,
+   "leftOnBench": 26.2,
+   "bestLineupPlayers": [
+    "Jared Goff",
+    "Emmett Johnson",
+    "Derrick Henry",
+    "Adonai Mitchell",
+    "Jaylen Waddle",
+    "Chris Godwin Jr.",
+    "Hunter Henry",
+    "Luther Burden III",
+    "David Montgomery"
+   ]
+  },
+  "12": {
+   "name": "degr",
+   "matchup": 1,
+   "points": 151.1,
+   "flow": [
+    0.0,
+    18.0,
+    34.3,
+    78.3,
+    103.4,
+    151.1
+   ],
+   "starters": [
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "window": "MNF",
+     "pts": 12.6,
+     "proj": 22.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "window": "SNF",
+     "pts": 13.8,
+     "proj": 13.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "nfl": "NE",
+     "window": "Sun late",
+     "pts": 44.0,
+     "proj": 15.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "nfl": "CAR",
+     "window": "MNF",
+     "pts": 30.2,
+     "proj": 11.0,
+     "injuryNow": null
+    },
+    {
+     "name": "KC Concepcion Jr.",
+     "pos": "WR",
+     "nfl": "CLE",
+     "window": "SNF",
+     "pts": 11.3,
+     "proj": 10.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "window": "MNF",
+     "pts": 4.9,
+     "proj": 15.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Dallas Goedert",
+     "pos": "TE",
+     "nfl": "PHI",
+     "window": "Thu–Sat",
+     "pts": 1.9,
+     "proj": 10.8,
+     "injuryNow": "Out (Shoulder)"
+    },
+    {
+     "name": "Makai Lemon",
+     "pos": "WR",
+     "nfl": "PHI",
+     "window": "Thu–Sat",
+     "pts": 16.1,
+     "proj": 8.2,
+     "injuryNow": null
+    },
+    {
+     "name": "Marvin Harrison Jr.",
+     "pos": "WR",
+     "nfl": "HOU",
+     "window": "Sun early",
+     "pts": 16.3,
+     "proj": 5.7,
+     "injuryNow": null
+    }
+   ],
+   "bench": [
+    {
+     "name": "Bryce Young",
+     "pos": "QB",
+     "nfl": "CAR",
+     "pts": 29.2,
+     "proj": 18.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "nfl": "CHI",
+     "pts": 15.9,
+     "proj": 7.1,
+     "injuryNow": null
+    },
+    {
+     "name": "Devaughn Vele",
+     "pos": "WR",
+     "nfl": "NO",
+     "pts": 11.7,
+     "proj": 5.8,
+     "injuryNow": null
+    },
+    {
+     "name": "Travis Hunter",
+     "pos": "DB",
+     "nfl": "JAX",
+     "pts": 5.8,
+     "proj": 5.5,
+     "injuryNow": null
+    },
+    {
+     "name": "AJ Barner",
+     "pos": "TE",
+     "nfl": "SEA",
+     "pts": 5.6,
+     "proj": 7.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "nfl": "TEN",
+     "pts": 5.5,
+     "proj": 5.5,
+     "injuryNow": null
+    },
+    {
+     "name": "Malik Washington",
+     "pos": "WR",
+     "nfl": "MIA",
+     "pts": 3.3,
+     "proj": 9.9,
+     "injuryNow": "Out (Knee)"
+    },
+    {
+     "name": "Kevin Coleman Jr.",
+     "pos": "WR",
+     "nfl": "MIA",
+     "pts": 1.1,
+     "proj": 2.2,
+     "injuryNow": null
+    },
+    {
+     "name": "CJ Daniels",
+     "pos": "WR",
+     "nfl": "LAR",
+     "pts": 0.0,
+     "proj": 5.3,
+     "injuryNow": null
+    },
+    {
+     "name": "Rashid Shaheed",
+     "pos": "WR",
+     "nfl": "SEA",
+     "pts": 0.0,
+     "proj": 5.7,
+     "injuryNow": null
+    }
+   ],
+   "zeroStarters": [],
+   "bestLineup": 182.8,
+   "leftOnBench": 31.7,
+   "bestLineupPlayers": [
+    "Bryce Young",
+    "Rhamondre Stevenson",
+    "Kyle Monangai",
+    "Jalen Coker",
+    "Marvin Harrison Jr.",
+    "Makai Lemon",
+    "AJ Barner",
+    "Ashton Jeanty",
+    "Devaughn Vele"
+   ]
+  }
+ },
+ "games": [
+  {
+   "winner": 4,
+   "loser": 1,
+   "margin": 40.05,
+   "flipsWithBestLineup": false,
+   "leadByWindow": {
+    "team": 1,
+    "values": [
+     0.0,
+     -51.65,
+     -70.55,
+     -58.55,
+     -42.85,
+     -40.05
+    ]
+   },
+   "teams": [
+    1,
+    4
+   ]
+  },
+  {
+   "winner": 2,
+   "loser": 6,
+   "margin": 34.1,
+   "flipsWithBestLineup": true,
+   "leadByWindow": {
+    "team": 2,
+    "values": [
+     0.0,
+     -38.05,
+     -12.0,
+     3.6,
+     3.6,
+     34.1
+    ]
+   },
+   "teams": [
+    2,
+    6
+   ]
+  },
+  {
+   "winner": 12,
+   "loser": 3,
+   "margin": 102.2,
+   "flipsWithBestLineup": false,
+   "leadByWindow": {
+    "team": 3,
+    "values": [
+     0.0,
+     -4.5,
+     -20.6,
+     -47.5,
+     -72.6,
+     -102.2
+    ]
+   },
+   "teams": [
+    3,
+    12
+   ]
+  },
+  {
+   "winner": 5,
+   "loser": 10,
+   "margin": 108.7,
+   "flipsWithBestLineup": false,
+   "leadByWindow": {
+    "team": 5,
+    "values": [
+     0.0,
+     16.7,
+     19.0,
+     26.2,
+     56.9,
+     108.7
+    ]
+   },
+   "teams": [
+    5,
+    10
+   ]
+  },
+  {
+   "winner": 9,
+   "loser": 7,
+   "margin": 14.8,
+   "flipsWithBestLineup": true,
+   "leadByWindow": {
+    "team": 7,
+    "values": [
+     0.0,
+     -54.0,
+     -33.5,
+     -14.8,
+     -14.8,
+     -14.8
+    ]
+   },
+   "teams": [
+    7,
+    9
+   ]
+  },
+  {
+   "winner": 8,
+   "loser": 11,
+   "margin": 103.25,
+   "flipsWithBestLineup": false,
+   "leadByWindow": {
+    "team": 8,
+    "values": [
+     0.0,
+     -8.95,
+     31.85,
+     47.55,
+     55.05,
+     103.25
+    ]
+   },
+   "teams": [
+    8,
+    11
+   ]
+  }
+ ],
+ "topStarters": [
+  [
+   48.2,
+   "Jahmyr Gibbs",
+   "PhilthyPhil",
+   "starter"
+  ],
+  [
+   46.0,
+   "Chuba Hubbard",
+   "CeeDeez Nutz",
+   "starter"
+  ],
+  [
+   44.0,
+   "Rhamondre Stevenson",
+   "degr",
+   "starter"
+  ],
+  [
+   43.0,
+   "DeVonta Smith",
+   "CeeDeez Nutz",
+   "starter"
+  ],
+  [
+   35.3,
+   "Javonte Williams",
+   "Bijan al Gaib",
+   "starter"
+  ],
+  [
+   34.9,
+   "Jonathan Taylor",
+   "Bad Bunny's Bush",
+   "starter"
+  ],
+  [
+   34.0,
+   "C.J. Stroud",
+   "PhilthyPhil",
+   "starter"
+  ],
+  [
+   31.7,
+   "Bucky Irving",
+   "PhilthyPhil",
+   "starter"
+  ],
+  [
+   30.5,
+   "Blake Corum",
+   "Murrdawgs Massage Parlor",
+   "starter"
+  ],
+  [
+   30.2,
+   "Jalen Coker",
+   "degr",
+   "starter"
+  ],
+  [
+   29.2,
+   "D'Andre Swift",
+   "Bad Bunny's Bush",
+   "starter"
+  ],
+  [
+   28.8,
+   "Jaxon Smith-Njigba",
+   "Murrdawgs Massage Parlor",
+   "starter"
+  ]
+ ],
+ "topBench": [
+  [
+   34.75,
+   "Caleb Williams",
+   "PhilthyPhil",
+   "bench"
+  ],
+  [
+   32.45,
+   "Dak Prescott",
+   "Geno-Cide Smith",
+   "bench"
+  ],
+  [
+   29.2,
+   "Bryce Young",
+   "degr",
+   "bench"
+  ],
+  [
+   28.95,
+   "Cam Ward",
+   "CeeDeez Nutz",
+   "bench"
+  ],
+  [
+   26.0,
+   "Malachi Fields",
+   "PerryCock",
+   "bench"
+  ],
+  [
+   24.1,
+   "Carnell Tate",
+   "Cheesehead10",
+   "bench"
+  ],
+  [
+   21.9,
+   "Omarion Hampton",
+   "Open for Business",
+   "bench"
+  ],
+  [
+   19.4,
+   "Anthony Richardson Sr.",
+   "Open for Business",
+   "bench"
+  ]
+ ],
+ "transactions": [
+  {
+   "type": "waiver",
+   "teams": [
+    "Open for Business"
+   ],
+   "adds": {
+    "Kirk Cousins": "Open for Business"
+   },
+   "drops": {},
+   "picks": [],
+   "faab": 0
+  },
+  {
+   "type": "waiver",
+   "teams": [
+    "Matty Ice"
+   ],
+   "adds": {
+    "Harrison Wallace III": "Matty Ice"
+   },
+   "drops": {
+    "Austin Ekeler": "Matty Ice"
+   },
+   "picks": [],
+   "faab": 0
+  },
+  {
+   "type": "free_agent",
+   "teams": [
+    "PerryCock"
+   ],
+   "adds": {},
+   "drops": {
+    "Reggie Virgil": "PerryCock"
+   },
+   "picks": [],
+   "faab": null
+  },
+  {
+   "type": "trade",
+   "teams": [
+    "Murrdawgs Massage Parlor",
+    "Cheesehead10"
+   ],
+   "adds": {
+    "Josh Cameron": "Murrdawgs Massage Parlor"
+   },
+   "drops": {
+    "Josh Cameron": "Cheesehead10"
+   },
+   "picks": [
+    "2029 Rd 2 (Murrdawgs Massage Parlor) to Cheesehead10"
+   ],
+   "faab": null
+  },
+  {
+   "type": "trade",
+   "teams": [
+    "PerryCock",
+    "degr"
+   ],
+   "adds": {
+    "Jordan Love": "PerryCock",
+    "Bryce Young": "degr"
+   },
+   "drops": {
+    "Jordan Love": "degr",
+    "Bryce Young": "PerryCock"
+   },
+   "picks": [
+    "2029 Rd 1 (PerryCock) to degr"
+   ],
+   "faab": null
+  },
+  {
+   "type": "free_agent",
+   "teams": [
+    "Murrdawgs Massage Parlor"
+   ],
+   "adds": {},
+   "drops": {
+    "Max Hurleman": "Murrdawgs Massage Parlor"
+   },
+   "picks": [],
+   "faab": null
+  },
+  {
+   "type": "waiver",
+   "teams": [
+    "Cheesehead10"
+   ],
+   "adds": {
+    "Myles Price": "Cheesehead10"
+   },
+   "drops": {},
+   "picks": [],
+   "faab": 0
+  },
+  {
+   "type": "waiver",
+   "teams": [
+    "Cheesehead10"
+   ],
+   "adds": {
+    "Tom Brady": "Cheesehead10"
+   },
+   "drops": {
+    "Myles Price": "Cheesehead10"
+   },
+   "picks": [],
+   "faab": 0
+  },
+  {
+   "type": "free_agent",
+   "teams": [
+    "Matty Ice"
+   ],
+   "adds": {},
+   "drops": {
+    "Emari Demercado": "Matty Ice"
+   },
+   "picks": [],
+   "faab": null
+  }
+ ],
+ "surprises": [
+  {
+   "name": "Chuba Hubbard",
+   "team": "CeeDeez Nutz",
+   "pts": 46.0,
+   "proj": 15.6,
+   "overProj": 30.4
+  },
+  {
+   "name": "DeVonta Smith",
+   "team": "CeeDeez Nutz",
+   "pts": 43.0,
+   "proj": 14.1,
+   "overProj": 28.9
+  },
+  {
+   "name": "Rhamondre Stevenson",
+   "team": "degr",
+   "pts": 44.0,
+   "proj": 15.3,
+   "overProj": 28.7
+  },
+  {
+   "name": "Jahmyr Gibbs",
+   "team": "PhilthyPhil",
+   "pts": 48.2,
+   "proj": 26.1,
+   "overProj": 22.1
+  },
+  {
+   "name": "Jalen Coker",
+   "team": "degr",
+   "pts": 30.2,
+   "proj": 11.0,
+   "overProj": 19.2
+  },
+  {
+   "name": "Jonathan Taylor",
+   "team": "Bad Bunny's Bush",
+   "pts": 34.9,
+   "proj": 15.9,
+   "overProj": 19.0
+  },
+  {
+   "name": "Blake Corum",
+   "team": "Murrdawgs Massage Parlor",
+   "pts": 30.5,
+   "proj": 11.5,
+   "overProj": 19.0
+  },
+  {
+   "name": "Javonte Williams",
+   "team": "Bijan al Gaib",
+   "pts": 35.3,
+   "proj": 19.4,
+   "overProj": 15.9
+  }
+ ],
+ "duds": [
+  {
+   "name": "Josh Allen",
+   "team": "Bad Bunny's Bush",
+   "pts": 4.35,
+   "proj": 23.2,
+   "underProj": 18.9
+  },
+  {
+   "name": "Ja'Marr Chase",
+   "team": "PerryCock",
+   "pts": 2.5,
+   "proj": 20.3,
+   "underProj": 17.8
+  },
+  {
+   "name": "Saquon Barkley",
+   "team": "ChrisUMD23",
+   "pts": 0.7,
+   "proj": 15.6,
+   "underProj": 14.9
+  },
+  {
+   "name": "Bo Nix",
+   "team": "PerryCock",
+   "pts": 3.15,
+   "proj": 17.7,
+   "underProj": 14.5
+  },
+  {
+   "name": "Colston Loveland",
+   "team": "Cheesehead10",
+   "pts": -0.5,
+   "proj": 12.4,
+   "underProj": 12.9
+  },
+  {
+   "name": "Patrick Mahomes",
+   "team": "Geno-Cide Smith",
+   "pts": 8.9,
+   "proj": 21.3,
+   "underProj": 12.4
+  },
+  {
+   "name": "Isaiah Likely",
+   "team": "Murrdawgs Massage Parlor",
+   "pts": 4.0,
+   "proj": 14.4,
+   "underProj": 10.4
+  },
+  {
+   "name": "Matthew Golden",
+   "team": "degr",
+   "pts": 4.9,
+   "proj": 15.3,
+   "underProj": 10.4
+  }
+ ],
+ "projectionNote": "proj is Sleeper's projection for that week scored with league settings, what managers saw when setting lineups; injuryNow is the player's injury status when this file was built",
+ "teamNames": {
+  "1": "Matty Ice",
+  "2": "Murrdawgs Massage Parlor",
+  "3": "Cheesehead10",
+  "4": "Bad Bunny's Bush",
+  "5": "CeeDeez Nutz",
+  "6": "PerryCock",
+  "7": "Geno-Cide Smith",
+  "8": "PhilthyPhil",
+  "9": "Bijan al Gaib",
+  "10": "Open for Business",
+  "11": "ChrisUMD23",
+  "12": "degr"
+ },
+ "note": "Flow arrays are cumulative starter points after each window: Start, Thu–Sat, Sun early, Sun late, SNF, MNF"
+}

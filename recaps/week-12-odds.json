@@ -1,0 +1,222 @@
+{
+ "week": 12,
+ "note": "Odds in percent from 10,000 simulated seasons. 'before' replays this week with the same rosters; small swings are noise.",
+ "teams": {
+  "Matty Ice": {
+   "before": {
+    "rank": 12,
+    "record": "2-9",
+    "gamesBackOfLastPlayoffSpot": 4.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   },
+   "after": {
+    "rank": 12,
+    "record": "2-10",
+    "gamesBackOfLastPlayoffSpot": 4.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   }
+  },
+  "Murrdawgs Massage Parlor": {
+   "before": {
+    "rank": 1,
+    "record": "8-3",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 88,
+    "title": 33
+   },
+   "after": {
+    "rank": 1,
+    "record": "9-3",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 93,
+    "title": 32
+   }
+  },
+  "Cheesehead10": {
+   "before": {
+    "rank": 8,
+    "record": "5-6",
+    "gamesBackOfLastPlayoffSpot": 1.0,
+    "playoffs": 14,
+    "bye": 0,
+    "title": 0
+   },
+   "after": {
+    "rank": 9,
+    "record": "5-7",
+    "gamesBackOfLastPlayoffSpot": 1.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   }
+  },
+  "Bad Bunny's Bush": {
+   "before": {
+    "rank": 2,
+    "record": "8-3",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 47,
+    "title": 10
+   },
+   "after": {
+    "rank": 2,
+    "record": "9-3",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 36,
+    "title": 9
+   }
+  },
+  "CeeDeez Nutz": {
+   "before": {
+    "rank": 6,
+    "record": "6-5",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 64,
+    "bye": 0,
+    "title": 1
+   },
+   "after": {
+    "rank": 5,
+    "record": "7-5",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 82,
+    "bye": 0,
+    "title": 2
+   }
+  },
+  "PerryCock": {
+   "before": {
+    "rank": 5,
+    "record": "6-5",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 88,
+    "bye": 5,
+    "title": 14
+   },
+   "after": {
+    "rank": 6,
+    "record": "6-6",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 87,
+    "bye": 0,
+    "title": 13
+   }
+  },
+  "Geno-Cide Smith": {
+   "before": {
+    "rank": 7,
+    "record": "6-5",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 32,
+    "bye": 0,
+    "title": 1
+   },
+   "after": {
+    "rank": 7,
+    "record": "6-6",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 17,
+    "bye": 0,
+    "title": 1
+   }
+  },
+  "PhilthyPhil": {
+   "before": {
+    "rank": 3,
+    "record": "7-4",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 49,
+    "title": 23
+   },
+   "after": {
+    "rank": 3,
+    "record": "8-4",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 63,
+    "title": 26
+   }
+  },
+  "Bijan al Gaib": {
+   "before": {
+    "rank": 4,
+    "record": "7-4",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 96,
+    "bye": 11,
+    "title": 18
+   },
+   "after": {
+    "rank": 4,
+    "record": "8-4",
+    "gamesBackOfLastPlayoffSpot": 0.0,
+    "playoffs": 100,
+    "bye": 8,
+    "title": 17
+   }
+  },
+  "Open for Business": {
+   "before": {
+    "rank": 10,
+    "record": "4-7",
+    "gamesBackOfLastPlayoffSpot": 2.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   },
+   "after": {
+    "rank": 10,
+    "record": "4-8",
+    "gamesBackOfLastPlayoffSpot": 2.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   }
+  },
+  "ChrisUMD23": {
+   "before": {
+    "rank": 11,
+    "record": "3-8",
+    "gamesBackOfLastPlayoffSpot": 3.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   },
+   "after": {
+    "rank": 11,
+    "record": "3-9",
+    "gamesBackOfLastPlayoffSpot": 3.0,
+    "playoffs": 0,
+    "bye": 0,
+    "title": 0
+   }
+  },
+  "degr": {
+   "before": {
+    "rank": 9,
+    "record": "4-7",
+    "gamesBackOfLastPlayoffSpot": 2.0,
+    "playoffs": 7,
+    "bye": 0,
+    "title": 0
+   },
+   "after": {
+    "rank": 8,
+    "record": "5-7",
+    "gamesBackOfLastPlayoffSpot": 1.0,
+    "playoffs": 15,
+    "bye": 0,
+    "title": 0
+   }
+  }
+ }
+}
