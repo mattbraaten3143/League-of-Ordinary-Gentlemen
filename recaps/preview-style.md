@@ -1,6 +1,6 @@
 # Playoff preview: style guide (approved by Matt, Dec 2026)
 
-The approved model articles for both leagues are in Matt's Claude doc "Playoff preview trial: OGSN and Disdained Dozen"
+The approved model article for this league is recaps/preview-model.md (also in Matt's Claude doc "Playoff preview trial: OGSN and Disdained Dozen",
 (Claude Docs project id f00e3d49-d960-43c8-b96d-ea5fd63228c2). Read the section for this league and match its voice,
 length and structure. That trial used pre-Week-14 seeds and only three weeks of player data; the real one uses the final
 bracket and the whole season.
