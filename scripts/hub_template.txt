@@ -1128,6 +1128,9 @@ $("hero").innerHTML=`<div class="htxt"><div class="kicker"><span class="pill hot
 if(recapNow){const h=recapHref(W);$("rcard").href=h;if(h.startsWith("http")){$("rcard").target="_blank";$("rcard").rel="noopener"}
   $("rcard").innerHTML=`<span class="eyebrow">Latest weekly recap</span><span class="wn">Week ${W}</span><p>${esc(recapNow.h)}</p><p style="color:var(--nav-muted)">Storylines, every matchup with game-flow charts, and the weekly awards.</p><span class="go">Read the recap →</span>`;}
 else $("rcard").innerHTML=`<span class="eyebrow">Weekly recaps</span><span class="wn">Archive</span><span class="go">All recaps →</span>`;
+{const pw=Object.keys(D.previews||{}).map(Number).sort((a,b)=>b-a)[0];
+ if(pw&&pw>(E.week||0)){const r=D.previews[pw];$("rcard").href=`#preview-${pw}`;$("rcard").removeAttribute("target");
+  $("rcard").innerHTML=`<span class="eyebrow">Playoff preview</span><span class="wn">Week ${pw}</span><p>${esc(r.title)}</p><p style="color:var(--nav-muted)">${esc(r.dek)}</p><span class="go">Read the preview →</span>`;}}
 const moves=(D.wire||[]).filter(x=>x.fcValue>0).sort((a,b)=>b.fcValue-a.fcValue).slice(0,3);
 const brief=x=>x.type==="trade"?x.sides.map(s=>`${tn(s.id)} get ${s.gets.slice(0,2).join(", ")}${s.gets.length>2?` +${s.gets.length-2} more`:""}`).join("; ")
   :`${tn(x.teams[0])} add ${x.adds.join(", ")}${x.faab!=null?` for $${x.faab}`:""}`;
@@ -1338,6 +1341,26 @@ function renderRecap(wk){
   return true;
 }
 
+
+/* ---------- Playoff preview (#preview-N, written by the site's writer) ---------- */
+const PV=D.previews||{};
+function renderPreview(wk){
+  const r=PV[wk]; if(!r) return false;
+  const P=x=>(x||[]).map(t=>`<p>${lk(t)}</p>`).join("");
+  const tm=s=>`<div class="row"><div class="tm">${nameBtn(s.n,"tm")}<span class="rec">(${s.s}) ${esc(s.r)}</span></div></div>`;
+  $("recapview").innerHTML=`<header class="phead"><div class="ph-txt"><a class="crumb" href="#home">← Home</a><span class="eyebrow">${esc(D.league.name)} · ${D.league.season} · Playoffs, Week ${wk}</span><h1>${esc(r.title)}</h1><p class="dek">${lk(r.dek)}</p></div></header>
+  <div class="rcol">
+    <section><div class="sechead bandhead"><h2>How we got here</h2><span class="eyebrow">The season so far</span></div><article class="rstory">${P(r.intro)}</article>
+      <p class="foot" style="padding:.4rem 0 0">Seeds: ${r.seeds.map(s=>`${s.s}. ${esc(s.n)} (${esc(s.r)})`).join(" · ")}</p></section>
+    <section><div class="bandhead"><h2>Round One</h2><span class="eyebrow">Every first-round game</span></div>
+      <div class="games">${r.matchups.map(m=>`<article class="game"><div class="score">${tm(m.a)}${tm(m.b)}</div>
+        <div class="gbody"><div class="txt"><h3>${esc(m.name)}<span class="tag hot">Round one</span></h3>${P(m.t)}<p><b>X factors</b></p>${P(m.x)}<p class="verdict"><b>The pick</b>${lk(m.pick)}</p></div></div></article>`).join("")}</div></section>
+    <section><div class="sechead bandhead"><h2>The road to the title</h2><span class="eyebrow">What could happen next</span></div><article class="rstory">${P(r.road)}</article></section>
+    <section><div class="sechead bandhead"><h2>The championship</h2><span class="eyebrow">${esc(r.final.a.n)} vs ${esc(r.final.b.n)}</span></div><article class="rstory">${P(r.final.t)}<p class="verdict"><b>Your champion: ${esc(r.final.champion)}.</b> ${lk(r.final.pick)}</p></article></section>
+    <p class="foot" style="padding:0">Written for fun from the league's own numbers and Sleeper projections. Picks are guesses, and nobody should bet on them.</p>
+  </div>`;
+  return true;
+}
 
 /* ---------- Shared team context (same rules as the trade analysis) ---------- */
 const SLOTS=["QB","RB","RB","WR","WR","WR","TE","FLEX","FLEX"], FLEXOK=new Set(["RB","WR","TE"]);
@@ -2193,6 +2216,7 @@ const views=[...document.querySelectorAll("[data-view]")];
 function route(){
   let h=decodeURIComponent(location.hash.slice(1))||"home", view=h, target=null, m;
   if((m=h.match(/^recap-(\d+)$/))&&renderRecap(m[1])) view="recap";
+  else if((m=h.match(/^preview-(\d+)$/))&&renderPreview(m[1])) view="recap";
   else if(!TITLES[h]||h==="recap"){const el=document.getElementById(h);const v=el&&el.closest("[data-view]");view=v?v.dataset.view:"home";target=v?el:null}
   views.forEach(v=>v.hidden=v.dataset.view!==view);
   const navKey=view==="recap"?"recaps":view;
@@ -2200,7 +2224,7 @@ function route(){
   document.querySelectorAll("#nav a").forEach(a=>a.getAttribute("href")==="#"+navHit?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   document.querySelectorAll("#nav .ng").forEach(g=>g.querySelector(".nt").classList.toggle("on",!!g.querySelector('a[aria-current="page"]')));
   closeMenus();
-  document.title=(view==="recap"?`Week ${m[1]} Recap`:TITLES[view])+" · Ordinary Gentleman Sports Network";
+  document.title=(view==="recap"?(h.startsWith("preview")?"Playoff Preview":`Week ${m[1]} Recap`):TITLES[view])+" · Ordinary Gentleman Sports Network";
   if(view==="playoffs"&&window.__runSims)window.__runSims();
   if(view==="hub")renderHub();
   if(dlg.open)dlg.close();

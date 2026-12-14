@@ -196,6 +196,10 @@ def build(week, old):
     L = f"/league/{LEAGUE}"
     state, league, users, rosters, picks = (get(p) for p in ("/state/nfl", L, L + "/users", L + "/rosters", L + "/traded_picks"))
     players = get("/players/nfl")
+    try:
+        winners_bracket = get(L + "/winners_bracket") or []
+    except Exception:
+        winners_bracket = (old or {}).get("bracket") or []
 
     def plab(pid):
         p = players.get(pid, {})
@@ -216,9 +220,11 @@ def build(week, old):
             "maxpf": round(s.get("ppts", 0) + s.get("ppts_decimal", 0) / 100, 2),
         }
 
-    weeks, ppts = [], defaultdict(list)
+    weeks, ppts, starter_log = [], defaultdict(list), []
     for w in range(1, week + 1):
         m = get(f"{L}/matchups/{w}") or []
+        starter_log.append({str(x["roster_id"]): [[(players.get(pid) or {}).get("full_name") or pid, round((x.get("players_points") or {}).get(pid, 0), 2)]
+                                                 for pid in (x.get("starters") or []) if pid and pid != "0"] for x in m})
         for x in m:
             for pid, v in (x.get("players_points") or {}).items():
                 ppts[pid].append((w, v, pid in (x.get("starters") or [])))
@@ -618,7 +624,7 @@ def build(week, old):
         "capital": capital, "capitalYears": years, "wire": wire,
         "editorial": old.get("editorial", {}),
         "tradeAnalysis": trade_analysis, "teamValue": team_value, "powerRankings": power,  # tradeAnalysis keeps every trade, newest first
-        "images": old.get("images", {}), "recapPages": old.get("recapPages", {}),
+        "images": old.get("images", {}), "recapPages": old.get("recapPages", {}), "previews": old.get("previews", {}),
         "office": old.get("office", {}), "awards": old.get("awards"),
         "assets": assets, "assetCols": ["id", "name", "pos", "age", "nfl", "value", "dd", "ros", "ppg", "games", "ir", "lineup", "taxi", "fcRaw"],
         "pickCols": ["label", "season", "round", "orig", "value", "tier", "avgSlot (next year) or orig team strength rank (later years)"],
@@ -626,6 +632,8 @@ def build(week, old):
                        if fc else old.get("valueModel")),
         "aliases": aliases,
         "schedule": schedule, "draftProjection": draft_proj, "rules": old.get("rules", {}),
+        "starterLog": starter_log,  # per week: {roster id: [[starter name, points], ...]} for the playoff preview's X factors
+        "bracket": winners_bracket,  # Sleeper's winners bracket once the playoffs are set (empty list before)
         "playoffs": {"teams": league["settings"].get("playoff_teams", 6), "start": pstart,
                      "roundType": league["settings"].get("playoff_round_type", 0),
                      "seedType": league["settings"].get("playoff_seed_type", 0),
