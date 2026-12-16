@@ -33,3 +33,13 @@ bracket and the whole season.
   the points champ picks 1.10 if it misses the title game. Disdained Dozen: playoff teams draft in elimination order,
   champion last). Storylines, not matchup-by-matchup analysis.
 - final: the two teams you see in the championship, a short paragraph or two, the champion, and a one-line pick.
+
+## Breaking news for the Week 15 preview (added by Matt, Dec 16)
+Bucky Irving appears to have retired. On the morning of Wednesday Dec 16 he posted on Instagram, "At 24, I'm closing a
+chapter that meant everything to me," after a string of cryptic posts. As of that morning the Buccaneers had not
+confirmed a retirement: they said he was excused from team activities for personal reasons. Treat him as very likely
+out for the fantasy playoffs, call it an apparent retirement (not official), and check WebSearch for any update before
+writing. Work it into the preview for the team that rosters him: who starts in his place, what it does to their
+projection and title path, and the jokes that come with losing a starting RB to retirement in the week of a bye.
+Keep it about football: no speculation about his reasons or personal life.
+In this league he's on PhilthyPhil (the 2 seed, on a bye in Week 15); he started 13 games and scored 246.4 as a starter, including 31.7 in Week 12 and 9.8 in Week 14.
