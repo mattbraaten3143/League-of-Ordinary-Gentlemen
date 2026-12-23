@@ -1346,15 +1346,21 @@ function renderRecap(wk){
 const PV=D.previews||{};
 function renderPreview(wk){
   const r=PV[wk]; if(!r) return false;
+  const RN=["","Round One","The Semifinals","The Title Game"], RT=["","Round one","Semifinal","Title game"], rd=r.round||1;
+  const diff=x=>{const v=x.pts-x.proj;return `${v<0?"−":"+"}${Math.abs(v).toFixed(2)}`};
+  const back=r.back?`<section><div class="sechead bandhead"><h2>${RN[rd-1]}, graded</h2><span class="eyebrow">Projected vs. scored</span></div><article class="rstory">${(r.back).map(t=>`<p>${lk(t)}</p>`).join("")}</article>
+      <div class="box"><div class="tablewrap"><table class="rtable"><thead><tr><th class="tm">Team</th><th>Proj.</th><th>Scored</th><th>+/−</th></tr></thead><tbody>${r.backRows.map(x=>`<tr><td class="tm" style="white-space:normal">${esc(x.n)}${x.bye?` <span style="font:400 .72rem var(--body);color:var(--muted);white-space:nowrap">(bye)</span>`:x.alive?"":` <span style="font:400 .72rem var(--body);color:var(--muted);white-space:nowrap">(out)</span>`}</td><td>${x.proj.toFixed(2)}</td><td>${x.pts.toFixed(2)}</td><td style="color:var(--${x.pts<x.proj?"lose":"win"})">${diff(x)}</td></tr>`).join("")}</tbody></table></div></div>
+      <p class="foot" style="padding:.4rem 0 0">Projected is Sleeper's number for the lineup each team actually started.</p></section>`:"";
   const P=x=>(x||[]).map(t=>`<p>${lk(t)}</p>`).join("");
   const tm=s=>`<div class="row"><div class="tm">${nameBtn(s.n,"tm")}<span class="rec">(${s.s}) ${esc(s.r)}</span></div></div>`;
   $("recapview").innerHTML=`<header class="phead"><div class="ph-txt"><a class="crumb" href="#home">← Home</a><span class="eyebrow">${esc(D.league.name)} · ${D.league.season} · Playoffs, Week ${wk}</span><h1>${esc(r.title)}</h1><p class="dek">${lk(r.dek)}</p></div></header>
   <div class="rcol">
     <section><div class="sechead bandhead"><h2>How we got here</h2><span class="eyebrow">The season so far</span></div><article class="rstory">${P(r.intro)}</article>
       <p class="foot" style="padding:.4rem 0 0">Seeds: ${r.seeds.map(s=>`${s.s}. ${esc(s.n)} (${esc(s.r)})`).join(" · ")}</p></section>
-    <section><div class="bandhead"><h2>Round One</h2><span class="eyebrow">Every first-round game</span></div>
+    ${back}
+    <section><div class="bandhead"><h2>${RN[rd]}</h2><span class="eyebrow">${rd>1?"Who's left":"Every first-round game"}</span></div>
       <div class="games">${r.matchups.map(m=>`<article class="game"><div class="score">${tm(m.a)}${tm(m.b)}</div>
-        <div class="gbody"><div class="txt"><h3>${esc(m.name)}<span class="tag hot">Round one</span></h3>${P(m.t)}<p><b>X factors</b></p>${P(m.x)}<p class="verdict"><b>The pick</b>${lk(m.pick)}</p></div></div></article>`).join("")}</div></section>
+        <div class="gbody"><div class="txt"><h3>${esc(m.name)}<span class="tag hot">${RT[rd]}</span></h3>${P(m.t)}<p><b>X factors</b></p>${P(m.x)}<p class="verdict"><b>The pick</b>${lk(m.pick)}</p></div></div></article>`).join("")}</div></section>
     <section><div class="sechead bandhead"><h2>The road to the title</h2><span class="eyebrow">What could happen next</span></div><article class="rstory">${P(r.road)}</article></section>
     <section><div class="sechead bandhead"><h2>The championship</h2><span class="eyebrow">${esc(r.final.a.n)} vs ${esc(r.final.b.n)}</span></div><article class="rstory">${P(r.final.t)}<p class="verdict"><b>Your champion: ${esc(r.final.champion)}.</b> ${lk(r.final.pick)}</p></article></section>
     <p class="foot" style="padding:0">Written for fun from the league's own numbers and Sleeper projections. Picks are guesses, and nobody should bet on them.</p>
