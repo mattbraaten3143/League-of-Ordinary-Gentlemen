@@ -723,6 +723,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .split h3{font-size:1.2rem;border-bottom:3px double var(--flag);padding-bottom:.3rem}
 .split .box:last-child h3{border-bottom-color:var(--oxblood)}
 @media (max-width:640px){.split{grid-template-columns:1fr}}
+.hero h1 a{color:inherit;text-decoration:none}.hero h1 a:hover{text-decoration:underline;text-decoration-thickness:.06em}
+.pvs{display:grid;gap:.5rem}
+.pvrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.8rem;align-items:center;background:var(--nav);color:var(--nav-ink);border-top:2px solid var(--flag);padding:.7rem .95rem;text-decoration:none}
+.pvrow .t{font-family:var(--display);font-size:1.1rem;line-height:1.2}.pvrow .t:last-child{text-align:right}
+.pvrow small{display:block;font-family:var(--ui);font-size:.68rem;color:var(--nav-muted);margin-top:.15rem;letter-spacing:.04em}
+.pvrow .v{font-family:var(--ui);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--nav-muted)}
+@media (max-width:860px){.hero.pv .htxt{order:-1}}
 </style>
 
 <header class="top">
@@ -1144,9 +1151,14 @@ $("hero").innerHTML=`<div class="htxt"><div class="kicker"><span class="pill hot
 if(recapNow){const h=recapHref(W);$("rcard").href=h;if(h.startsWith("http")){$("rcard").target="_blank";$("rcard").rel="noopener"}
   $("rcard").innerHTML=`<span class="eyebrow">Latest weekly recap</span><span class="wn">Week ${W}</span><p>${esc(recapNow.h)}</p><p style="color:var(--nav-muted)">Storylines, every matchup with game-flow charts, and the weekly awards.</p><span class="go">Read the recap →</span>`;}
 else $("rcard").innerHTML=`<span class="eyebrow">Weekly recaps</span><span class="wn">Archive</span><span class="go">All recaps →</span>`;
+/* A playoff preview newer than the latest recap is the top story; the recap keeps the card below. Once that week's recap posts, the recap leads again. */
 {const pw=Object.keys(D.previews||{}).map(Number).sort((a,b)=>b-a)[0];
- if(pw&&pw>(E.week||0)){const r=D.previews[pw];$("rcard").href=`#preview-${pw}`;$("rcard").removeAttribute("target");
-  $("rcard").innerHTML=`<span class="eyebrow">Playoff preview</span><span class="wn">Week ${pw}</span><p>${esc(r.title)}</p><p style="color:var(--nav-muted)">${esc(r.dek)}</p><span class="go">Read the preview →</span>`;}}
+ if(pw&&pw>(E.week||0)){const r=D.previews[pw], RL=["","Round one","Semifinals","Title game"][r.round||1];
+  const row=m=>`<a class="pvrow" href="#preview-${pw}"><span class="t">${esc(m.a.n)}<small>${m.a.s} seed · ${esc(m.a.r)}</small></span><span class="v">vs</span><span class="t">${esc(m.b.n)}<small>${m.b.s} seed · ${esc(m.b.r)}</small></span></a>`;
+  $("hero").classList.add("pv");
+  $("hero").innerHTML=`<div class="htxt"><div class="kicker"><span class="pill hot">New · Playoff preview</span><span class="eyebrow">Week ${pw} · ${RL}</span></div>
+  <h1><a href="#preview-${pw}">${esc(r.title.replace(/^[^:]*Preview:\s*/,"").replace(/^./,c=>c.toUpperCase()))}</a></h1><p class="dek">${lk(r.dek)}</p><div class="pvs">${r.matchups.map(row).join("")}</div>
+  <div class="ctas"><a class="btn solid" href="#preview-${pw}">Read the preview</a>${recapNow?`<a class="btn" href="${esc(recapHref(W))}"${ext(recapHref(W))}>Week ${W} recap</a>`:""}</div></div>${photo("home")}`;}}
 const moves=(D.wire||[]).filter(x=>x.fcValue>0).sort((a,b)=>b.fcValue-a.fcValue).slice(0,3);
 const brief=x=>x.type==="trade"?x.sides.map(s=>`${tn(s.id)} get ${s.gets.slice(0,2).join(", ")}${s.gets.length>2?` +${s.gets.length-2} more`:""}`).join("; ")
   :`${tn(x.teams[0])} add ${x.adds.join(", ")}${x.faab!=null?` for $${x.faab}`:""}`;
