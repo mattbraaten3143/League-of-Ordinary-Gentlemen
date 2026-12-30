@@ -708,6 +708,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .split .box:last-child h3{border-bottom-color:var(--oxblood)}
 @media (max-width:640px){.split{grid-template-columns:1fr}}
 .hero h1 a{color:inherit;text-decoration:none}.hero h1 a:hover{text-decoration:underline;text-decoration-thickness:.06em}
+.tapet{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.92rem}
+.tapet th,.tapet td{padding:.55rem .7rem;border-bottom:1px solid var(--rule,rgba(128,128,128,.3));text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.tapet thead th{font-family:var(--display);font-size:1.02rem;line-height:1.15}.tapet tbody th{font-weight:400;color:var(--muted);font-size:.82rem}
+table.tapet th,table.tapet td{white-space:normal!important;text-transform:none!important;letter-spacing:0!important;min-width:0;line-height:1.3}
+table.tapet thead th{color:var(--ink);font-size:.98rem}
 .pvs{display:grid;gap:.5rem}
 .pvrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.8rem;align-items:center;background:var(--nav);color:var(--nav-ink);border-top:2px solid var(--flag);padding:.7rem .95rem;text-decoration:none}
 .pvrow .t{font-family:var(--display);font-size:1.1rem;line-height:1.2}.pvrow .t:last-child{text-align:right}
@@ -1364,17 +1369,22 @@ function renderPreview(wk){
       <div class="box"><div class="tablewrap"><table class="rtable"><thead><tr><th class="tm">Team</th><th>Proj.</th><th>Scored</th><th>+/−</th></tr></thead><tbody>${r.backRows.map(x=>`<tr><td class="tm" style="white-space:normal">${esc(x.n)}${x.bye?` <span style="font:400 .72rem var(--body);color:var(--muted);white-space:nowrap">(bye)</span>`:x.alive?"":` <span style="font:400 .72rem var(--body);color:var(--muted);white-space:nowrap">(out)</span>`}</td><td>${x.proj.toFixed(2)}</td><td>${x.pts.toFixed(2)}</td><td style="color:var(--${x.pts<x.proj?"lose":"win"})">${diff(x)}</td></tr>`).join("")}</tbody></table></div></div>
       <p class="foot" style="padding:.4rem 0 0">Projected is Sleeper's number for the lineup each team actually started.</p></section>`:"";
   const P=x=>(x||[]).map(t=>`<p>${lk(t)}</p>`).join("");
+  const SEC=x=>(x||[]).map(z=>`<section><div class="sechead bandhead"><h2>${esc(z.h)}</h2><span class="eyebrow">${esc(z.eyebrow||"")}</span></div><article class="rstory">${P(z.t)}${(z.items||[]).map(i=>`<p><b>${esc(i.b)}.</b> ${lk(i.t)}</p>`).join("")}</article></section>`).join("");
+  const tape=r.tape?`<section><div class="sechead bandhead"><h2>Tale of the tape</h2><span class="eyebrow">The season, side by side</span></div><div class="box"><table class="tapet"><thead><tr><th></th><th>${esc(r.tape.a)}</th><th>${esc(r.tape.b)}</th></tr></thead><tbody>${r.tape.rows.map(x=>`<tr><th>${esc(x[0])}</th><td>${esc(x[1])}</td><td>${esc(x[2])}</td></tr>`).join("")}</tbody></table></div></section>`:"";
   const tm=s=>`<div class="row"><div class="tm">${nameBtn(s.n,"tm")}<span class="rec">(${s.s}) ${esc(s.r)}</span></div></div>`;
   $("recapview").innerHTML=`<header class="phead"><div class="ph-txt"><a class="crumb" href="#home">← Home</a><span class="eyebrow">${esc(D.league.name)} · ${D.league.season} · Playoffs, Week ${wk}</span><h1>${esc(r.title)}</h1><p class="dek">${lk(r.dek)}</p></div></header>
   <div class="rcol">
     <section><div class="sechead bandhead"><h2>How we got here</h2><span class="eyebrow">The season so far</span></div><article class="rstory">${P(r.intro)}</article>
       <p class="foot" style="padding:.4rem 0 0">Seeds: ${r.seeds.map(s=>`${s.s}. ${esc(s.n)} (${esc(s.r)})`).join(" · ")}</p></section>
     ${back}
-    <section><div class="bandhead"><h2>${RN[rd]}</h2><span class="eyebrow">${rd>1?"Who's left":"Every first-round game"}</span></div>
+    ${SEC(r.sections)}
+    ${tape}
+    <section><div class="bandhead"><h2>${RN[rd]}</h2><span class="eyebrow">${rd===3?"One game left":rd>1?"Who's left":"Every first-round game"}</span></div>
       <div class="games">${r.matchups.map(m=>`<article class="game"><div class="score">${tm(m.a)}${tm(m.b)}</div>
         <div class="gbody"><div class="txt"><h3>${esc(m.name)}<span class="tag hot">${RT[rd]}</span></h3>${P(m.t)}<p><b>X factors</b></p>${P(m.x)}<p class="verdict"><b>The pick</b>${lk(m.pick)}</p></div></div></article>`).join("")}</div></section>
-    <section><div class="sechead bandhead"><h2>The road to the title</h2><span class="eyebrow">What could happen next</span></div><article class="rstory">${P(r.road)}</article></section>
-    <section><div class="sechead bandhead"><h2>The championship</h2><span class="eyebrow">${esc(r.final.a.n)} vs ${esc(r.final.b.n)}</span></div><article class="rstory">${P(r.final.t)}<p class="verdict"><b>Your champion: ${esc(r.final.champion)}.</b> ${lk(r.final.pick)}</p></article></section>
+    ${SEC(r.after)}
+    <section><div class="sechead bandhead"><h2>${rd===3?"What's on the line":"The road to the title"}</h2><span class="eyebrow">${rd===3?"Money, picks and bragging rights":"What could happen next"}</span></div><article class="rstory">${P(r.road)}</article></section>
+    <section><div class="sechead bandhead"><h2>${rd===3?"The verdict":"The championship"}</h2><span class="eyebrow">${esc(r.final.a.n)} vs ${esc(r.final.b.n)}</span></div><article class="rstory">${P(r.final.t)}<p class="verdict"><b>Your champion: ${esc(r.final.champion)}.</b> ${lk(r.final.pick)}</p></article></section>
     <p class="foot" style="padding:0">Written for fun from the league's own numbers and Sleeper projections. Picks are guesses, and nobody should bet on them.</p>
   </div>`;
   return true;

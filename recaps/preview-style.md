@@ -41,3 +41,6 @@ bracket and the whole season.
   games. Don't repeat last week's jokes, and update every split (records when a player clears a number) through last week.
 - Bucky Irving: report only whether he's expected to play. His absence is personal, so no jokes about it, and no riffing
   on the team name Buckys Therapist (formerly PhilthyPhil).
+- Title game: the big one. Longer than the others, still joke-heavy, but it gives both finalists real props for how they
+  got there. Use "sections" for each team's story and "after" for the day-by-day watch guide and the rooting guide for
+  the ten teams that are out.

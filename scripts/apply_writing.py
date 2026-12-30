@@ -145,6 +145,10 @@ def preview(week, draft_path):
      "back": [paragraphs: how the last round went against the projections],
     "matchups" are that round's games, and "final" may only name teams still alive.
     The projected-vs-scored table is filled in from last week's recaps/week-N-facts.json.
+    Any preview may add longer sections: "sections" (shown before the matchups) and "after" (shown after them), each
+     [{"h": heading, "eyebrow": small label, "t": [paragraphs], "items": [{"b": bold lead-in, "t": text}]}] (t or items).
+    The title-game preview also gets a tale-of-the-tape table, worked out from the site data.
+    If Sleeper has not filled in the next round yet, the title game is taken from last week's semifinal scores.
     Records and seeds shown on the page come from the site data. Checked against Sleeper's
     bracket (DATA.bracket) when it is there, otherwise against seeds 3 v 6 and 4 v 5."""
     d = json.load(open(DATA))
@@ -164,6 +168,11 @@ def preview(week, draft_path):
     if sorted(seeds) != list(range(1, P + 1)) or len(set(seeds.values())) != P or not all(str(v) in T for v in seeds.values()):
         probs.append(f"seeds must map 1..{P} to {P} different roster ids")
     br = [m for m in (d.get("bracket") or []) if m.get("r") == rnd and m.get("p") in (None, 1) and m.get("t1") and m.get("t2")]
+    if not br and rnd == 3:  # Sleeper is slow to fill in the final: use the semifinal scores
+        pts = {x["id"]: x["pts"] for w in d["weeks"] if w["week"] == week - 1 for g in w["games"] for x in g}
+        semis = [m for m in (d.get("bracket") or []) if m.get("r") == 2 and m.get("p") is None and m.get("t1") in pts and m.get("t2") in pts]
+        if len(semis) == 2:
+            br = [dict(zip(("t1", "t2"), (max((m["t1"], m["t2"]), key=pts.get) for m in semis)))]
     if br:
         want = {frozenset((m["t1"], m["t2"])) for m in br}
     elif rnd > 1:
@@ -191,11 +200,32 @@ def preview(week, draft_path):
     if rnd > 1:
         ff = json.load(open(os.path.join(ROOT, "recaps", f"week-{week - 1}-facts.json")))["teams"]
         rows = []
+        prev = {i for m in d.get("bracket") or [] if m.get("r") == rnd - 1 and m.get("p") is None for i in (m.get("t1"), m.get("t2"))}
         for k in sorted(seeds):
+            if rnd > 2 and seeds[k] not in prev:
+                continue
             t = ff[str(seeds[k])]
             rows.append({**side(seeds[k]), "proj": round(sum(x.get("proj") or 0 for x in t["starters"]), 2), "pts": t["points"],
                          "bye": not t.get("matchup"), "alive": seeds[k] in alive})
         back = {"back": dr["back"], "backRows": rows}
+    for k in ("sections", "after"):
+        if dr.get(k):
+            if not all(x.get("h") and (x.get("t") or x.get("items")) for x in dr[k]):
+                fail([f"{k}: every section needs h and either t or items"])
+            back[k] = dr[k]
+    if rnd == 3:
+        a, b = sorted(alive, key=lambda i: seed_of[i])
+        start = week - 2
+        def tape(i):
+            t, sc = T[str(i)], {w["week"]: x["pts"] for w in d["weeks"] for g in w["games"] for x in g if x["id"] == i}
+            reg = [sc[w] for w in sc if w < start]
+            pl = d["projLineups"].get(str(i)) or []
+            log = [(p, n, w) for w, day in enumerate(d["starterLog"], 1) if w in sc for n, p in day.get(str(i), [])]
+            p, n, w = max(log)
+            return [rec(i), f"{t['pf']:,.2f}", f"{sum(reg) / len(reg):.1f}", "-".join(map(str, t["allplay"])), f"{max(sc.values()):.2f} (Wk {max(sc, key=sc.get)})",
+                    f"{min(sc.values()):.2f} (Wk {min(sc, key=sc.get)})", f"{n} {p:g} (Wk {w})", f"{sc[week - 1]:.2f}", f"{pl[0]:.2f}" if pl else "n/a"]
+        back["tape"] = {"a": T[str(a)]["name"], "b": T[str(b)]["name"], "rows": [list(z) for z in zip(
+            ["Record", "Points", "Per game", "If everybody played everybody", "Best week", "Worst week", "Best single start", "Semifinal", f"Week {week} projection"], tape(a), tape(b))]}
     d.setdefault("previews", {})[str(week)] = {
         "week": week, "round": rnd, **back, "title": dr["title"], "dek": dr["dek"], "intro": dr["intro"],
         "seeds": [side(seeds[k]) for k in sorted(seeds)],
